@@ -18,7 +18,7 @@ class _WebviewScreenState extends State<WebviewScreen> {
     super.initState();
     _controller = WebViewController()
       ..setJavaScriptMode(JavaScriptMode.unrestricted)
-      ..loadRequest(Uri.parse(widget.articleUrl)); 
+      ..loadRequest(Uri.parse(widget.articleUrl));
   }
 
   @override
